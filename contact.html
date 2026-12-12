@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FV-Contact</title>
+     <style>a.button,p{font-size:20px}.breadcrumbs *,a.button{line-height:100%;text-decoration:none}.section-header,a.button{font-weight:500;display:inline-block}*,.nice-select .list{box-sizing:border-box;padding:0}.nice-select .list,.nice-select:after{pointer-events:none;position:absolute}@font-face{font-family:GeneralSanst;src:url('../fonts/GeneralSans-Extralight.woff2') format('woff2'),url('../fonts/GeneralSans-Extralight.woff') format('woff'),url('../fonts/GeneralSans-Extralight.ttf') format('truetype');font-weight:200;font-display:swap;font-style:normal}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-ExtralightItalic.woff2') format('woff2'),url('../fonts/GeneralSans-ExtralightItalic.woff') format('woff'),url('../fonts/GeneralSans-ExtralightItalic.ttf') format('truetype');font-weight:200;font-display:swap;font-style:italic}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-Light.woff2') format('woff2'),url('../fonts/GeneralSans-Light.woff') format('woff'),url('../fonts/GeneralSans-Light.ttf') format('truetype');font-weight:300;font-display:swap;font-style:normal}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-LightItalic.woff2') format('woff2'),url('../fonts/GeneralSans-LightItalic.woff') format('woff'),url('../fonts/GeneralSans-LightItalic.ttf') format('truetype');font-weight:300;font-display:swap;font-style:italic}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-Regular.woff2') format('woff2'),url('../fonts/GeneralSans-Regular.woff') format('woff'),url('../fonts/GeneralSans-Regular.ttf') format('truetype');font-weight:400;font-display:swap;font-style:normal}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-Italic.woff2') format('woff2'),url('../fonts/GeneralSans-Italic.woff') format('woff'),url('../fonts/GeneralSans-Italic.ttf') format('truetype');font-weight:400;font-display:swap;font-style:italic}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-Medium.woff2') format('woff2'),url('../fonts/GeneralSans-Medium.woff') format('woff'),url('../fonts/GeneralSans-Medium.ttf') format('truetype');font-weight:500;font-display:swap;font-style:normal}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-MediumItalic.woff2') format('woff2'),url('../fonts/GeneralSans-MediumItalic.woff') format('woff'),url('../fonts/GeneralSans-MediumItalic.ttf') format('truetype');font-weight:500;font-display:swap;font-style:italic}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-Semibold.woff2') format('woff2'),url('../fonts/GeneralSans-Semibold.woff') format('woff'),url('../fonts/GeneralSans-Semibold.ttf') format('truetype');font-weight:600;font-display:swap;font-style:normal}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-SemiboldItalic.woff2') format('woff2'),url('../fonts/GeneralSans-SemiboldItalic.woff') format('woff'),url('../fonts/GeneralSans-SemiboldItalic.ttf') format('truetype');font-weight:600;font-display:swap;font-style:italic}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-Bold.woff2') format('woff2'),url('../fonts/GeneralSans-Bold.woff') format('woff'),url('../fonts/GeneralSans-Bold.ttf') format('truetype');font-weight:700;font-display:swap;font-style:normal}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-BoldItalic.woff2') format('woff2'),url('../fonts/GeneralSans-BoldItalic.woff') format('woff'),url('../fonts/GeneralSans-BoldItalic.ttf') format('truetype');font-weight:700;font-display:swap;font-style:italic}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-Variable.woff2') format('woff2'),url('../fonts/GeneralSans-Variable.woff') format('woff'),url('../fonts/GeneralSans-Variable.ttf') format('truetype');font-weight:200 700;font-display:swap;font-style:normal}@font-face{font-family:GeneralSans;src:url('../fonts/GeneralSans-VariableItalic.woff2') format('woff2'),url('../fonts/GeneralSans-VariableItalic.woff') format('woff'),url('../fonts/GeneralSans-VariableItalic.ttf') format('truetype');font-weight:200 700;font-display:swap;font-style:italic}a,b,h1,h2,h3,h4,h5,h6,input,label,p,span,textarea,ul,ul>li{font-family:GeneralSans;color:#17212f}p{line-height:140%}*{margin:0}a.button{padding:16px 40px;border-radius:50px;border:1px solid #0065eb;background:#fff;color:#0065eb;text-align:center}a.button.full{color:#fff;background:#0065eb}a.button.dark{color:#fff;background:#17212f;border-color:#17212f}a.button.white{color:#17212f;background:#fff}a.button.light{color:#0065eb;background:#c3ddff;border-color:#c3ddff}a.button.transparent-dark,a.button.transparent-grey{border-color:#17212f;color:#17212f}a.button.transparent-grey{opacity:.5}@media (max-width:1400.98px){p{font-size:18px}a.button{font-size:18px;padding:14px 20px}}img{max-width:100%;height:auto}.container{max-width:1600px;margin:0 auto}.sec{padding:75px 0;overflow:hidden}.section-header{max-width:100%;width:100%;text-align:center;font-size:55px;margin-bottom:45px}.section-header.white{color:#fff;border:none}a.white,h1.white,h2.white,h3.white,h4.white,h5.white,h6.white,p.white,span.white{color:#fff}.breadcrumbs{display:flex;gap:10px;align-items:center}.breadcrumbs *{color:#17212f;font-weight:500}.nice-select,.nice-select .option{cursor:pointer;font-weight:400;outline:0}.breadcrumbs .inactive{color:#757575}.blog-text-editor{padding-right:100px}.blog-text-editor h1,.blog-text-editor h2,.blog-text-editor h3,.blog-text-editor h4,.blog-text-editor h5,.blog-text-editor h6{margin:40px 0 20px;font-weight:600}.blog-text-editor h2{font-size:35px}.blog-text-editor h3{font-size:25px;font-weight:500}.blog-text-editor p{font-size:20px;margin-bottom:20px}.blog-text-editor ul{margin-bottom:20px}.blog-text-editor ul li{position:relative;display:inline-block;width:80%;font-size:20px;margin-bottom:15px;padding-left:20px}.blog-text-editor ul li::before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background-color:#0065eb;top:9px;left:0}@media (max-width:1600.98px){.container{max-width:1400px}}@media (max-width:1400.98px){.sec{padding:50px 0}.section-header{font-size:35px}.container{max-width:1200px}}@media (max-width:1200.98px){.container{max-width:960px}}.nice-select{-webkit-tap-highlight-color:transparent;background-color:#fff;border-radius:5px;border:1px solid #e8e8e8;box-sizing:border-box;clear:both;display:block;float:left;font-family:inherit;font-size:14px;height:42px;line-height:40px;padding-left:18px;padding-right:30px;position:relative;text-align:left!important;-webkit-transition:.2s ease-in-out;transition:.2s ease-in-out;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;white-space:nowrap;width:auto}.nice-select:hover{border-color:#dbdbdb}.nice-select.open,.nice-select:active,.nice-select:focus{border-color:#999}.nice-select:after{border-bottom:2px solid #999;border-right:2px solid #999;content:'';display:block;height:5px;margin-top:-4px;right:12px;top:50%;-webkit-transform-origin:66% 66%;-ms-transform-origin:66% 66%;transform-origin:66% 66%;-webkit-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg);-webkit-transition:.15s ease-in-out;transition:.15s ease-in-out;width:5px}.nice-select.open:after{-webkit-transform:rotate(-135deg);-ms-transform:rotate(-135deg);transform:rotate(-135deg)}.nice-select.open .list{opacity:1;pointer-events:auto;-webkit-transform:scale(1) translateY(0);-ms-transform:scale(1) translateY(0);transform:scale(1) translateY(0)}.nice-select.disabled{border-color:#ededed;color:#999;pointer-events:none}.nice-select.disabled:after{border-color:#ccc}.hero .col-2 img,.nice-select.wide{width:100%}.nice-select.wide .list{left:0!important;right:0!important}.nice-select.right{float:right}.nice-select.right .list{left:auto;right:0}.nice-select.small{font-size:12px;height:36px;line-height:34px}.nice-select.small:after{height:4px;width:4px}.nice-select.small .option{line-height:34px;min-height:34px}.nice-select .list{background-color:#fff;border-radius:5px;box-shadow:0 0 0 1px rgba(68,68,68,.11);margin-top:4px;opacity:0;overflow:hidden;top:100%;left:0;-webkit-transform-origin:50% 0;-ms-transform-origin:50% 0;transform-origin:50% 0;-webkit-transform:scale(.75) translateY(-21px);-ms-transform:scale(.75) translateY(-21px);transform:scale(.75) translateY(-21px);-webkit-transition:.2s cubic-bezier(.5, 0, 0, 1.25),opacity .15s ease-out;transition:.2s cubic-bezier(.5, 0, 0, 1.25),opacity .15s ease-out;z-index:9}.nice-select .list:hover .option:not(:hover){background-color:transparent!important}.nice-select .option{line-height:40px;list-style:none;min-height:40px;padding-left:18px;padding-right:29px;text-align:left;-webkit-transition:.2s;transition:.2s}.nice-select .option.focus,.nice-select .option.selected.focus,.nice-select .option:hover{background-color:#f6f6f6}.nice-select .option.selected{font-weight:700}.nice-select .option.disabled{background-color:transparent;color:#999;cursor:default}.header .container .header-buttons .burger-button,.header .container .header-logo .header-logo-small,.hero .col-1 .hero-buttons .burger-button,.mobile-menu,.no-csspointerevents .nice-select .list{display:none}.no-csspointerevents .nice-select.open .list{display:block}.header .container{height:100px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:40px;position:relative;transition:2s}.header .container .header-logo{width:200px}.header .container .header-logo img,.header .container .localization img{width:100%;height:auto}.header .container .header-naivation{margin-right:auto;margin-left:0}.header .container .header-naivation ul{display:flex;flex-wrap:wrap;column-gap:50px;list-style:none}.header .container .header-naivation ul li a{font-size:20px;text-decoration:none;font-weight:500}.header .container .localization{width:120px;margin-left:auto}.header .container .header-buttons{margin-left:0}.header.sticky{position:fixed;top:0;left:0;width:100%;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,.1);background-color:#fff}@media (max-width:1400.98px){.header .container .header-logo{max-width:160px}.header .container .header-naivation{margin:0}.header .container .header-naivation ul{column-gap:40px}.header .container .header-naivation ul li a{font-size:18px}.header .container .header-buttons{margin-left:0}.header .container .localization{max-width:80px;margin-left:auto}}@media (max-width:1200.98px){.header .container,.header .container .header-naivation ul{gap:20px}.header .container .header-logo{max-width:140px}.header .container .header-naivation{margin:0}.header .container .header-naivation ul li a{font-size:16px}.header .container .header-buttons{margin-left:0}.header .container .localization{max-width:60px;margin-left:0}}@media (max-width:992.98px){a.button{font-size:18px;padding:11px 20px}.container{max-width:720px}.header .container{flex-wrap:wrap}.header .container .header-naivation{display:none}.header .container .localization{margin-left:auto}.header .container .header-buttons{display:flex;gap:10px}.header .container .header-buttons .burger-button{width:42px;height:42px;border-radius:50px;border:none;outline:0;background:#0065eb;display:flex;justify-content:center;align-items:center}}@media (max-width:767.98px){.container{max-width:540px}.mobile-menu{padding:0 20px;display:flex;flex-direction:column;position:absolute;top:0;left:0;width:100vw;height:0;background:#fff;z-index:20;overflow:hidden;transition:.3s}.mobile-menu-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}.mobile-menu-head .header-logo .header-logo-small{height:50px;width:auto}.mobile-menu .close-mobile-menu{width:42px;height:42px;outline:0;border:none;background:#0065eb;border-radius:50px;display:flex;align-items:center;justify-content:center}.mobile-menu-body{padding-bottom:40px;border-bottom:1px solid #c3ddff}.mobile-menu .mobile-navigation ul{list-style:none}.mobile-menu .mobile-navigation ul li a{text-decoration:none;font-size:35px;margin-bottom:10px;font-weight:600}.mobile-menu-buttons{margin-top:auto}.mobile-menu-buttons .button{width:100%;font-size:18px}.mobile-menu.open{height:100vh;padding:16px 20px;transition:.3s}}.hero{display:flex;column-gap:60px;justify-content:space-between}.hero .col-1{flex-basis:830px}.hero .col-1 h1{font-size:55px;font-weight:500;margin-bottom:35px}.hero .col-1 p{font-size:25px;max-width:600px;margin-bottom:20px;font-weight:300;color:#757575}.hero .col-1 .hero-buttons{margin-top:30px;display:flex;flex-wrap:wrap;column-gap:25px}.hero .col-2{flex-basis:700px}.hero .wistia_responsive_padding{border-radius:10px;overflow:hidden}@media (max-width:1600.98px){.hero .col-1{flex-basis:750px}.hero .col-1 h1{font-size:45px;margin-bottom:30px}.hero .col-1 p{font-size:20px}}@media (max-width:1400.98px){.hero .col-1{flex-basis:620px}.hero .col-1 h1{font-size:35px}.hero .col-1 .hero-buttons{margin-top:40px}}@media (max-width:1200.98px){.hero{gap:40px;flex-wrap:wrap;justify-content:center}.hero .col-1{width:80%;text-align:center}.hero .col-1 h1{font-size:40px}.hero .col-1 .hero-buttons{justify-content:center}.hero .col-2{width:80%}}@media (max-width:576.98px){a.button{font-size:18px;padding:18px 20px}.sec{padding:30px 0}.section-header{font-size:30px;margin-bottom:30px}.breadcrumbs{flex-wrap:wrap}.blog-text-editor ul li{width:100%;font-weight:400}.blog-text-editor ul li b,.blog-text-editor ul li strong{font-weight:500}.blog-text-editor h2{font-size:35px}.blog-text-editor h3{font-size:30px;font-weight:600}.container{max-width:100%;width:100%;margin:0;padding:0 20px}.header,.hero .col-1 .hero-buttons a.button{width:100%}.header .container{width:100%;height:auto;padding:16px 20px;gap:10px;max-width:100%}.header .container .header-logo{width:45px}.header .container .header-logo .header-logo-full{display:none}.header .container .header-logo .header-logo-small{display:inline-block}.header .container .header-buttons .button{font-size:14px;padding:12px 24px;line-height:100%;align-items:center;background:#0065eb;color:#fff}.hero{padding-top:25px;gap:25px}.hero .col-1{text-align:left}.hero .col-1 h1{font-size:40px}.hero .col-1 p{font-weight:400}.hero .col-1 .hero-buttons{row-gap:15px}}</style>
+    <link rel="stylesheet" href="/assets/css/slick.css" as="style">
+
+
+</head>
+<body>
+
+    <header class="header ">
+        <div class="container">
+            <div class="header-logo">
+                <a href="index.html"><img class="header-logo-full" src="/assets/images/FV Header Logo.png" alt=""></a>
+                <a href="index.html"><img class="header-logo-small" src="/assets/images/logo-minimal.svg" alt=""></a>
+            </div>
+            <nav class="header-naivation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="">Testemonials</a></li>
+                    <li><a href="">Pricing</a></li>
+                    <li><a href="">FAQs</a></li>
+                    <li><a href="blog.html">Case Studies</a></li>
+                    <li><a href="">Playbook</a></li>
+                </ul>
+            </nav>
+            <div class="localization">
+                <img src="/assets/images/Localization Widget.png" alt="">
+                
+            </div>
+            <div class="header-buttons">
+                <a class="button full" href="contact.html">Book a Call</a>
+                <button class="burger-button" id="open-mobile-menu">
+                    <svg width="22" height="18" viewBox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21.1244 1.84615H0.766169C0.328358 1.84615 0 1.5 0 0.923077C0 0.346154 0.328358 0 0.875622 0H21.1244C21.5622 0 22 0.346154 22 0.923077C22 1.5 21.5622 1.84615 21.1244 1.84615ZM21.1244 9.92308H0.766169C0.328358 9.92308 0 9.57692 0 9C0 8.42308 0.328358 8.07692 0.875622 8.07692H21.1244C21.5622 8.07692 22 8.42308 22 9C22 9.57692 21.5622 9.92308 21.1244 9.92308ZM21.1244 18H0.766169C0.328358 18 0 17.6538 0 17.0769C0 16.5 0.328358 16.1538 0.875622 16.1538H21.1244C21.5622 16.1538 22 16.5 22 17.0769C22 17.6538 21.5622 18 21.1244 18Z" fill="white"/>
+                    </svg>
+                </button>
+                
+            </div>
+        </div>
+        
+    </header>
+
+
+    <div class="mobile-menu">
+        <div class="mobile-menu-head">
+            <div class="header-logo">
+                <a href="index.html"><img class="header-logo-small" src="/assets/images/logo-minimal.svg" alt=""></a>
+            </div>
+
+            <button class="close-mobile-menu" id="close-m-menu">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11.8322 9.99958L19.6199 17.7874C20.1267 18.294 20.1267 19.1131 19.6199 19.6196C19.1134 20.1262 18.2943 20.1262 17.7878 19.6196L9.99987 11.8318L2.21229 19.6196C1.70547 20.1262 0.886688 20.1262 0.380113 19.6196C-0.126704 19.113 -0.126704 18.294 0.380113 17.7874L8.16764 9.99958L0.380174 2.21181C-0.126644 1.70524 -0.126644 0.886154 0.380174 0.379639C0.500336 0.259136 0.643125 0.163565 0.800337 0.0984173C0.957549 0.033268 1.12608 -0.000175476 1.29626 1.14441e-05C1.6279 1.14441e-05 1.95967 0.126959 2.21235 0.379639L9.99987 8.16741L17.7878 0.379639C17.9079 0.259155 18.0507 0.163595 18.2079 0.0984478C18.3651 0.0333004 18.5337 -0.000150681 18.7038 1.14441e-05C19.0355 1.14441e-05 19.3673 0.126959 19.6199 0.379639C20.1267 0.886213 20.1267 1.70524 19.6199 2.21181L11.8322 9.99958Z" fill="white"/>
+                </svg>    
+            </button>
+        </div>
+        <div class="mobile-menu-body">
+            <div class="mobile-navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="blog-single.html">Playbook</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="mobile-menu-buttons">
+            <a href="contact.html" class="button full">Agenda una Consultoría Estratégica</a>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class=" sec contact-main">
+            <div class="col-1">
+                <h2 class="section-header">Contact Us</h2>
+                <p>Please use the following form to get in touch with me.</p>
+            </div>
+            <div class="col-2">
+                <form action="/contact/#form-submission" method="post" aria-label="Contact form">
+                    <p>How can I help you? *</p>
+                    
+                    <select id="subject-field" name="subject-field">
+                      <option value="Questions about the Fitness Transformation group">I need to create a guided video</option>
+                      <option value="Additional information for the Mr. Olympia Academy">Need to gain more leads</option>
+                      <option value="Request for an online trainer">Request for an online trainer</option>
+                      <option value="Collaboration opportunities">Collaboration opportunities</option>
+                      <option value="Other queries">Other queries</option>
+                    </select>
+                  
+                    <p>What is your name? *</p>
+                    
+                    <input type="text" id="name-field" name="name-field" placeholder="Name Surname" required>
+                  
+                    <p>How can I reach you? *</p>
+                    
+                    <input type="email" id="email-field" name="email-field" placeholder="Email Address" required>
+                  
+                    <p>What can I do for you? *</p>
+                    
+                    <textarea id="message-field" name="message-field" rows="5" placeholder="Your message here" required></textarea>
+                                  
+                  
+                    <input type="submit" value="Submit">
+                  </form>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class=" container flex-wrapper">
+            <div class="footer-info">
+                <a href="insdex.html"><img src="/assets/images/FV Header Logo.png" alt=""></a>
+                <p>Our approach not only reduces the cost of your ads, but also fosters greater alignment between sales and marketing teams.</p>
+            </div>
+            <div class="footer-col">
+                <h3 class="h3">
+                    Navigation
+                </h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="">Playbook</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="blog.html">Resources</a></li>
+                    <li><a href="contact.html">Contacat Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="h3">
+                    Services
+                </h3>
+                <ul>
+                    <li><a href="">LinkedIn Ads</a></li>
+                    <li><a href="">Facebook Ads</a></li>
+                    <li><a href="">Lead Generation</a></li>
+                </ul>
+            </div>
+        
+            <div class="footer-col">
+                <h3 class="h3">
+                    Social Links
+                </h3>
+                <ul>
+                    <li><a href="">Linked In</a></li>
+                    <li><a href="">Facebook</a></li>
+                    <li><a href="">Twitter</a></li>
+                    <li><a href="">Instagram</a></li>
+                    <li><a href="">Contacat Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="h3">
+                    Social Links
+                </h3>
+                <ul>
+                    <li><a href="">Linked In</a></li>
+                    <li><a href="">Facebook</a></li>
+                    <li><a href="">Twitter</a></li>
+                    <li><a href="">Instagram</a></li>
+                    <li><a href="">Contacat Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container">
+            <hr>
+            <div class="flex-wrapper flex-2">
+                <span class="copyright">@2024 Founder Video LDT. All rights reserved. Designder By ALX Designs</span>
+                <div class="footer-legal">
+                    <a class="legal-link" href="">Legal</a>
+                    <a class="legal-link" href="">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="video-modal"></div>
+
+    <!-- Scripts -->
+    <link rel="stylesheet" href="/assets/css/theme-style.css" as="style">
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="/assets/js/jquery.nice-select.min.js"></script> 
+    <script src="/assets/js/main.js"></script>
+    
+    
+</body>
+</html>
